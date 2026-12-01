@@ -1,12 +1,12 @@
 # krakend-jsonschema
-A JSON schema validator for the KrakenD API Gateway
+A JSON Schema validator for the KrakenD API Gateway. See the [documentation](https://www.krakend.io/docs/endpoints/json-schema/).
 
 ## Usage
 Include in your `krakend.json` the JSON Schema configuration associated to every `endpoint` needing it. For instance:
 
 ```
 {
-	"version": "2",
+	"version": 4,
 	"endpoints": [
 		{
 			"endpoint": "/foo",
